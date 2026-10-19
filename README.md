@@ -1,6 +1,6 @@
 # Halls website
 
-Static site for SwiftByte LLC and Halls. No application framework, build service, analytics scripts, or runtime dependencies are required.
+Static site for SwiftByte LLC and Halls. No application framework, build service, or runtime dependencies are required. Google Analytics (Firebase project `meetandeatpsu`, stream `G-ZE55755C93`) runs through `/analytics.js` on every page, reporting the path without the query string. `/download.html` has its own copy that also tags poster QR scans (`/download?p=<poster>`). `/meetandeat/open/` deliberately has no analytics (its CSP blocks connections). Keep the privacy policy's “The Site” section in sync.
 
 ## Preview and validate
 
@@ -17,7 +17,7 @@ The authoritative homepage is `index.html`; keep the matching `/meetandeat/index
 
 See [feature sources](docs/feature-sources.md) and [Rotato renders](docs/rotato-renders.md). The page describes the current iOS source tree, with the dedicated Pro promotion removed. Publish alongside the corresponding app release; the existing App Store build may not yet include every new feature. Android has its own store link and is explicitly described as having potentially different features.
 
-The privacy policy (effective September 30, 2026) reflects the app as audited that day: no accounts, Google Analytics for Firebase as the only automatic collection (screen views and `Analytics.logTransaction` purchase events), and on-device-only HealthKit writes, location, meal history and BTChat. Update it, and the App Store privacy label and Google Play Data safety form, whenever the app starts collecting something new.
+The privacy policy (effective October 19, 2026) reflects the app as audited on September 30, plus Google Analytics on the website: no accounts, Google Analytics for Firebase as the only automatic collection (screen views and `Analytics.logTransaction` purchase events), and on-device-only HealthKit writes, location, meal history and BTChat. Update it, and the App Store privacy label and Google Play Data safety form, whenever the app starts collecting something new.
 
 ## Universal links
 
