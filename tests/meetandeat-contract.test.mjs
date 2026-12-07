@@ -189,9 +189,10 @@ test("all stable pages expose crawler metadata, explicit actions, and JavaScript
     );
     assert.match(html, /<meta property="og:title"/u, page);
     assert.match(html, /<meta property="og:description"/u, page);
+    // The homepage mirror carries the large link-preview card; share pages use the app icon.
     assert.match(
       html,
-      /<meta property="og:image" content="https:\/\/swiftbyte\.app\/AppIcon\.png">/u,
+      /<meta property="og:image" content="https:\/\/swiftbyte\.app\/(?:AppIcon\.png|assets\/og\/halls-og\.png)">/u,
       page,
     );
     assert.match(html, /Open in Halls/u, page);

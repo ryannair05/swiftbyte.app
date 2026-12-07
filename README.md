@@ -6,16 +6,20 @@ Static site for SwiftByte LLC and Halls. No application framework, build service
 
 ```sh
 python3 scripts/preview.py
-node --test tests/meetandeat-contract.test.mjs
+node --test tests/*.test.mjs
 ```
 
 Open http://127.0.0.1:4173. `scripts/preview.py` serves the repo root from any working directory, disables caching, and supports byte-range requests. Plain `python3 -m http.server` doesn't support ranges, so Safari won't play the promo video with it. The main product page is available at both `/` and `/meetandeat/`. Shared hall, dish and transit links retain their existing paths.
 
-The authoritative homepage is `index.html`; keep the matching `/meetandeat/index.html` copy in sync (only its canonical/OG URL differs). Presentation is shared in `styles.css`; `site.js` handles the mobile navigation, the keyboard-accessible feature tabs, scroll reveals, the promo video, and the scan-to-download panel shown on desktops without an app store (Windows, Linux, ChromeOS). `/download.html` sends iPhone, iPad and Mac to the App Store and Android to Google Play. Supporting routes use `meetandeat/styles.css`.
+The authoritative homepage is `index.html`. `/meetandeat/index.html` is a generated mirror (only its canonical/og:url differ); after editing the homepage run `node scripts/sync-mirror.mjs`, and the tests fail if you forget.
+
+Every page shares `styles.css`. `site.js` (all pages) handles the mobile menu, scroll reveals, the pinned dining story, stat counters, the promo video and the scan-to-download panel shown on desktops without an app store (`/download.html` sends those desktops to `/#get`). `motion.js` is the homepage's motion layer, built on GSAP + ScrollTrigger vendored in `vendor/` (GSAP 3.13, free under GreenSock's standard license): the hero entrance, masked headline reveals, the six-apps orbit, parallax, clip-path transitions, scroll-reactive marquees and hover tilt. The page is complete without it. `meetandeat/route-diagram.mjs` runs the CATA route diagram on `/` and `/meetandeat/cata/`.
+
+The pages under `/meetandeat/` exist for shared links and universal-link fallbacks; the homepage doesn't link to them, and everything they show is also on the homepage. Assets are documented in [docs/assets.md](docs/assets.md).
 
 ## Content and assets
 
-See [feature sources](docs/feature-sources.md) and [Rotato renders](docs/rotato-renders.md). The page describes the current iOS source tree, with the dedicated Pro promotion removed. Publish alongside the corresponding app release; the existing App Store build may not yet include every new feature. Android has its own store link and is explicitly described as having potentially different features.
+See [feature sources](docs/feature-sources.md) and [site assets](docs/assets.md). The page describes Halls 1.4.3 (App Store, December 2, 2026), with the dedicated Pro promotion removed. Android has its own store link and is explicitly described as having potentially different features.
 
 The privacy policy (effective October 19, 2026) reflects the app as audited on September 30, plus Google Analytics on the website: no accounts, Google Analytics for Firebase as the only automatic collection (screen views and `Analytics.logTransaction` purchase events), and on-device-only HealthKit writes, location, meal history and BTChat. Update it, and the App Store privacy label and Google Play Data safety form, whenever the app starts collecting something new.
 

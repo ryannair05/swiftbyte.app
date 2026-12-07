@@ -1,6 +1,6 @@
 # Website feature sources
 
-Reviewed September 30, 2026 against `/Users/ryannair/Developer/Penn-State-Meals`.
+Reviewed September 30, 2026 against `/Users/ryannair/Developer/Penn-State-Meals`. The December 2026 redesign also presents the 1.4.3 release (App Store, December 2): Discover tab with study rooms, event map and clubs (1,174 orgs, per the Discover screen), class schedule import, bus Live Activities with seat counts, and Favorites & Alerts. Its copy is drawn from the release's screens and the MGMT 485 presentation handoff (`~/Developer/Assets/Halls Presentation/HANDOFF.md`); the 5.0 rating (14 ratings) and iOS 17 minimum were checked against the App Store lookup API on December 7, 2026.
 
 | Website content | App evidence |
 | --- | --- |
@@ -20,4 +20,4 @@ Store availability and iOS 17 requirement were checked against:
 - https://apps.apple.com/us/app/meet-and-eat-campus-dining/id6446225508
 - https://play.google.com/store/apps/details?id=com.ryannair05.meetandeat
 
-No fabricated testimonials, user counts, live arrival times, or current menu availability are presented. PSU-specific features are distinguished from dining support at Barnard and UGA. Published nutrition is not described as an allergy-safety guarantee. Screenshots are examples, not a live feed.
+No fabricated testimonials, usage numbers, live arrival times, or current menu availability are presented. By choice, the site shows no analytics or revenue figures. PSU-specific features are distinguished from dining support at Barnard and UGA. Published nutrition is not described as an allergy-safety guarantee. Screenshots are examples, not a live feed.

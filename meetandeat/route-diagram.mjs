@@ -1,21 +1,23 @@
-// Starts the CATA route diagram when it scrolls into view: lines draw on, then the route
-// chips (already running along the lines from page load) fade in. With reduced motion the
-// diagram stays static and the SVG animations are paused.
-const diagram = document.querySelector(".diagram");
-const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+// Starts each CATA route diagram (.diagram) when it scrolls into view: the lines draw on, the
+// stops and phones arrive, then the route chips (already riding the lines since page load, via
+// SMIL animateMotion with negative begin offsets) fade in. Used by / and /meetandeat/cata/.
+const diagrams = document.querySelectorAll(".diagram");
 
-if (diagram && reduceMotion.matches) {
-  diagram.querySelectorAll("svg").forEach((svg) => svg.pauseAnimations());
-} else if (diagram && "IntersectionObserver" in window) {
-  diagram.classList.add("is-ready");
+if (diagrams.length && "IntersectionObserver" in window) {
   const observer = new IntersectionObserver(
-    ([entry]) => {
-      if (!entry.isIntersecting) return;
-      observer.disconnect();
-      diagram.classList.add("is-live");
-      setTimeout(() => diagram.classList.add("is-running"), 1400);
+    (entries) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        observer.unobserve(entry.target);
+        entry.target.classList.add("is-live");
+        setTimeout(() => entry.target.classList.add("is-running"), 1400);
+      }
     },
-    { threshold: 0.25 },
+    // Start once the diagram is well into view, not the moment its edge appears.
+    { rootMargin: "0px 0px -18% 0px" },
   );
-  observer.observe(diagram);
+  diagrams.forEach((diagram) => {
+    diagram.classList.add("is-ready");
+    observer.observe(diagram);
+  });
 }

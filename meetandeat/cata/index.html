@@ -2,54 +2,51 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="color-scheme" content="light dark" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="referrer" content="no-referrer" />
-    <meta
-      http-equiv="Content-Security-Policy"
-      content="default-src 'self'; connect-src https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; style-src 'self'; script-src 'self' https://*.googletagmanager.com; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
-    />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; style-src 'self'; script-src 'self' https://*.googletagmanager.com; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'" />
     <title>CATA in Halls</title>
-    <meta
-      name="description"
-      content="Open CATA in Halls to explore campus routes and stops."
-    />
+    <meta name="description" content="Open CATA in Halls to explore campus routes and stops." />
+    <meta name="theme-color" content="#f5f6f8" />
     <meta name="apple-itunes-app" content="app-id=6446225508" />
     <link rel="canonical" href="https://swiftbyte.app/meetandeat/cata/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Halls" />
     <meta property="og:title" content="CATA in Halls" />
-    <meta
-      property="og:description"
-      content="Routes, stops, and useful CATA information in Halls."
-    />
+    <meta property="og:description" content="Routes, stops, and useful CATA information in Halls." />
     <meta property="og:url" content="https://swiftbyte.app/meetandeat/cata/" />
     <meta property="og:image" content="https://swiftbyte.app/AppIcon.png" />
     <meta name="twitter:card" content="summary" />
-    <link rel="icon" href="/AppIcon.png" type="image/png" />
-    <link rel="stylesheet" href="/meetandeat/styles.css?v=20260930g" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png" />
+    <link rel="stylesheet" href="/styles.css?v=20261207" />
+    <script src="/site.js" defer></script>
     <script type="module" src="/meetandeat/route-diagram.mjs"></script>
     <script src="/analytics.js"></script>
   </head>
   <body>
-    <div class="site-shell">
-      <nav class="site-nav" aria-label="Primary navigation">
-        <a class="brand" href="/meetandeat/"
-          ><img src="/AppIcon.png" alt="" /><span
-            >Halls</span
-          ></a
-        >
-        <a class="nav-link" href="/meetandeat/">Product page</a>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="header">
+      <nav class="nav wrap" aria-label="Main">
+        <a class="brand" href="/" aria-label="Halls home"><img src="/assets/brand/apple-touch-icon.png" width="32" height="32" alt="" />Halls</a>
+        <div class="nav-links" id="navigation">
+          <a href="/#dining">Dining</a><a href="/#cata">Buses</a><a href="/#discover">Campus</a>
+        </div>
+        <a class="button button-small" href="/download.html">Get the app</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Menu"><span></span><span></span></button>
       </nav>
-      <main>
-        <section class="route-diagram" aria-labelledby="route-diagram-title">
-          <div class="diagram-head">
-            <p class="eyebrow">CATA in Halls</p>
-            <h1 id="route-diagram-title">Every route, color‑coded.</h1>
-            <p class="lede">Watch the buses move, pick the routes you ride, and check when the next one gets to your stop.</p>
+      <div class="progress" aria-hidden="true"></div>
+    </header>
+    <main id="main" class="page">
+      <section class="transit transit-page">
+        <div class="wrap">
+          <div class="section-head centered">
+            <p class="eyebrow c-red"><span class="chip">RL</span>CATA in Halls</p>
+            <h1 class="title">Know when your bus is <span class="accent">actually coming.</span></h1>
+            <p class="lede">Watch every bus move, see how full it is, and follow yours to your stop.</p>
             <div class="actions">
-              <a class="button primary" href="meetandeat://cata">Open in Halls</a>
-              <a class="button" href="https://apps.apple.com/us/app/halls-campus-dining/id6446225508" rel="noopener noreferrer">Download on the App Store</a>
+              <a class="button" href="meetandeat://cata">Open in Halls</a>
+              <a class="button button-quiet" href="https://apps.apple.com/us/app/halls-campus-dining/id6446225508" rel="noopener noreferrer">Download on the App Store</a>
             </div>
           </div>
           <div class="diagram">
@@ -88,64 +85,80 @@
                 <animateMotion dur="14s" begin="-14.0s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#w-v" /></animateMotion>
               </g>
             </svg>
-            <svg class="diagram-lines diagram-tall" viewBox="0 0 400 1800" aria-hidden="true">
-              <path class="line feeder" pathLength="1" stroke="#FDCC0A" d="M 420 250 H 352" />
-              <path class="line feeder" pathLength="1" stroke="#9A65FF" d="M -20 860 H 58" />
-              <path id="t-bl" class="line" pathLength="1" stroke="#0071CA" d="M 250 -20 V 520 L 60 710 V 1110 L 250 1300 V 1820" /><path id="t-rl" class="line" pathLength="1" stroke="#FD0006" d="M 270 -20 V 520 L 80 710 V 1110 L 270 1300 V 1820" /><path id="t-cc" class="line" pathLength="1" stroke="#00009A" d="M 290 -20 V 520 L 100 710 V 1110 L 290 1300 V 1820" /><path id="t-n" class="line" pathLength="1" stroke="#01AFF1" d="M 310 -20 V 520 L 120 710 V 1110 L 310 1300 V 1820" /><path id="t-up" class="line" pathLength="1" stroke="#2ACACC" d="M 330 -20 V 520 L 140 710 V 1110 L 330 1300 V 1820" /><path id="t-v" class="line" pathLength="1" stroke="#FF6500" d="M 350 -20 V 520 L 160 710 V 1110 L 350 1300 V 1820" />
-              <rect class="interchange" x="238" y="14" width="124" height="22" rx="11" />
-              <rect class="interchange" x="238" y="1764" width="124" height="22" rx="11" />
-              <circle class="stop" cx="388" cy="250" r="9" />
-              <circle class="stop" cx="12" cy="860" r="9" />
+            <svg class="diagram-lines diagram-tall" viewBox="0 0 400 1440" aria-hidden="true">
+              <path class="line feeder" pathLength="1" stroke="#FDCC0A" d="M 420 200 H 352" />
+              <path class="line feeder" pathLength="1" stroke="#9A65FF" d="M -20 688 H 58" />
+              <path id="t-bl" class="line" pathLength="1" stroke="#0071CA" d="M 250 -16 V 416 L 60 568 V 888 L 250 1040 V 1456" /><path id="t-rl" class="line" pathLength="1" stroke="#FD0006" d="M 270 -16 V 416 L 80 568 V 888 L 270 1040 V 1456" /><path id="t-cc" class="line" pathLength="1" stroke="#00009A" d="M 290 -16 V 416 L 100 568 V 888 L 290 1040 V 1456" /><path id="t-n" class="line" pathLength="1" stroke="#01AFF1" d="M 310 -16 V 416 L 120 568 V 888 L 310 1040 V 1456" /><path id="t-up" class="line" pathLength="1" stroke="#2ACACC" d="M 330 -16 V 416 L 140 568 V 888 L 330 1040 V 1456" /><path id="t-v" class="line" pathLength="1" stroke="#FF6500" d="M 350 -16 V 416 L 160 568 V 888 L 350 1040 V 1456" />
+              <rect class="interchange" x="238" y="11.2" width="124" height="22" rx="11" />
+              <rect class="interchange" x="238" y="1411.2" width="124" height="22" rx="11" />
+              <circle class="stop" cx="388" cy="200" r="9" />
+              <circle class="stop" cx="12" cy="688" r="9" />
               <g class="chip">
                 <rect x="-20.0" y="-11" width="40" height="22" rx="11" fill="#0071CA" />
                 <text y="4.5">BL</text>
-                <animateMotion dur="17s" begin="-0.5s" repeatCount="indefinite"><mpath href="#t-bl" /></animateMotion>
+                <animateMotion dur="14s" begin="-0.5s" repeatCount="indefinite"><mpath href="#t-bl" /></animateMotion>
               </g><g class="chip">
                 <rect x="-20.0" y="-11" width="40" height="22" rx="11" fill="#FD0006" />
                 <text y="4.5">RL</text>
-                <animateMotion dur="22s" begin="-3.2s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#t-rl" /></animateMotion>
+                <animateMotion dur="18s" begin="-3.2s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#t-rl" /></animateMotion>
               </g><g class="chip">
                 <rect x="-20.0" y="-11" width="40" height="22" rx="11" fill="#00009A" />
                 <text y="4.5">CC</text>
-                <animateMotion dur="14s" begin="-5.9s" repeatCount="indefinite"><mpath href="#t-cc" /></animateMotion>
+                <animateMotion dur="11s" begin="-5.9s" repeatCount="indefinite"><mpath href="#t-cc" /></animateMotion>
               </g><g class="chip">
                 <rect x="-15.5" y="-11" width="31" height="22" rx="11" fill="#01AFF1" />
                 <text y="4.5">N</text>
-                <animateMotion dur="20s" begin="-8.6s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#t-n" /></animateMotion>
+                <animateMotion dur="16s" begin="-8.6s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#t-n" /></animateMotion>
               </g><g class="chip">
                 <rect x="-20.0" y="-11" width="40" height="22" rx="11" fill="#2ACACC" />
                 <text y="4.5">UP</text>
-                <animateMotion dur="25s" begin="-11.3s" repeatCount="indefinite"><mpath href="#t-up" /></animateMotion>
+                <animateMotion dur="20s" begin="-11.3s" repeatCount="indefinite"><mpath href="#t-up" /></animateMotion>
               </g><g class="chip">
                 <rect x="-15.5" y="-11" width="31" height="22" rx="11" fill="#FF6500" />
                 <text y="4.5">V</text>
-                <animateMotion dur="18s" begin="-14.0s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#t-v" /></animateMotion>
+                <animateMotion dur="14s" begin="-14.0s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#t-v" /></animateMotion>
               </g>
             </svg>
             <div class="stations">
               <figure class="station">
-                <img src="/assets/renders/cata-bus.webp" width="760" height="1296" alt="A bus on the CATA map in Halls, counterclockwise via Beaver Ave with 3 of 36 seats taken" />
-                <figcaption><strong>Tap any bus</strong><span>See which way it’s headed and how full it is.</span></figcaption>
+                <img class="phone" src="/assets/phones/cata.webp" width="676" height="1392" loading="lazy" alt="The CATA map in Halls, with buses on the Blue Loop, Red Link and other routes around campus" />
+                <figcaption><strong>Every bus, live</strong><span>Each route in its own color, moving on the map.</span></figcaption>
               </figure>
               <figure class="station">
-                <img src="/assets/renders/cata-routes.webp" width="760" height="1296" alt="The Available Routes list in Halls with each CATA route’s colored badge" />
-                <figcaption><strong>Pick your routes</strong><span>Show just the ones you ride.</span></figcaption>
+                <img class="phone" src="/assets/phones/buscard.webp" width="676" height="1392" loading="lazy" alt="A Blue Loop bus card: clockwise via College Ave, 9 of 36 passengers, with a Track on Lock Screen button" />
+                <figcaption><strong>See how full it is</strong><span>Tap a bus: 9&nbsp;of&nbsp;36 seats taken.</span></figcaption>
               </figure>
               <figure class="station">
-                <img src="/assets/renders/cata-stop.webp" width="760" height="1296" alt="Upcoming departures at E College Ave at Atherton Hall, in minutes" />
-                <figcaption><strong>Check your stop</strong><span>The next buses, and how many minutes away they are.</span></figcaption>
+                <img class="phone" src="/assets/phones/lock.webp" width="676" height="1392" loading="lazy" alt="A Lock Screen Live Activity: Blue Loop to S. Allen Street in 8 minutes, 9 of 36 seats, with the route on a map" />
+                <figcaption><strong>Follow it from your Lock Screen</strong><span>A Live Activity counts down to your stop.</span></figcaption>
               </figure>
             </div>
           </div>
-        </section>
-      </main>
-      <footer class="site-footer">
-        <p>© 2026 SwiftByte LLC</p>
-        <p>
-          <a href="mailto:support@swiftbyte.app">Support</a> ·
-          <a href="/privacypolicy.html">Privacy Policy</a>
-        </p>
-      </footer>
-    </div>
+          <div class="transit-notes">
+            <p class="fine">Times and seat counts come from CATA and can change.</p>
+            <a class="text-link back-link" href="/">See everything Halls does</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer-top">
+          <div>
+            <a class="brand" href="/" aria-label="Halls home"><img src="/assets/brand/apple-touch-icon.png" width="32" height="32" alt="" />Halls</a>
+            <p>Dining, buses and campus life at Penn State, in one free app.</p>
+          </div>
+          <div class="footer-links">
+            <div><span>Explore</span><a href="/#dining">Dining</a><a href="/#cata">CATA buses</a><a href="/#discover">Discover</a></div>
+            <div><span>Support</span><a href="/contactme.html">Contact &amp; support</a><a href="mailto:support@swiftbyte.app">support@swiftbyte.app</a><a href="https://www.instagram.com/hallsapp/">Instagram</a></div>
+            <div><span>Legal</span><a href="/privacypolicy.html">Privacy policy</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use</a></div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>Designed and built by Ryan Nair. © 2026 SwiftByte LLC.</span>
+          <span>An independent app, not affiliated with Penn State or CATA.</span>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

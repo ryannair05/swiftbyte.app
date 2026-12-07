@@ -2,95 +2,76 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="color-scheme" content="light dark" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="referrer" content="no-referrer" />
-    <meta
-      http-equiv="Content-Security-Policy"
-      content="default-src 'self'; connect-src https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; style-src 'self'; script-src 'self' https://*.googletagmanager.com; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
-    />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; style-src 'self'; script-src 'self' https://*.googletagmanager.com; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'" />
     <title>South Food District — Halls</title>
-    <meta
-      name="description"
-      content="Open Penn State South dining in Halls."
-    />
+    <meta name="description" content="Open Penn State South dining in Halls." />
+    <meta name="theme-color" content="#f5f6f8" />
     <meta name="apple-itunes-app" content="app-id=6446225508" />
     <link rel="canonical" href="https://swiftbyte.app/meetandeat/hall/south/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Halls" />
     <meta property="og:title" content="South Food District — Halls" />
-    <meta
-      property="og:description"
-      content="A stable page for Penn State South dining. Open the dining menu in Halls."
-    />
-    <meta
-      property="og:url"
-      content="https://swiftbyte.app/meetandeat/hall/south/"
-    />
+    <meta property="og:description" content="A stable page for Penn State South dining. Open the dining menu in Halls." />
+    <meta property="og:url" content="https://swiftbyte.app/meetandeat/hall/south/" />
     <meta property="og:image" content="https://swiftbyte.app/AppIcon.png" />
     <meta name="twitter:card" content="summary" />
-    <link rel="icon" href="/AppIcon.png" type="image/png" />
-    <link rel="stylesheet" href="/meetandeat/styles.css?v=20260930g" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png" />
+    <link rel="stylesheet" href="/styles.css?v=20261207" />
+    <script src="/site.js" defer></script>
     <script type="module" src="/meetandeat/hall-link.mjs"></script>
     <script src="/analytics.js"></script>
   </head>
   <body>
-    <div class="site-shell">
-      <nav class="site-nav" aria-label="Primary navigation">
-        <a class="brand" href="/meetandeat/"
-          ><img src="/AppIcon.png" alt="" /><span
-            >Halls</span
-          ></a
-        ><a class="nav-link" href="/meetandeat/">All halls</a>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="header">
+      <nav class="nav wrap" aria-label="Main">
+        <a class="brand" href="/" aria-label="Halls home"><img src="/assets/brand/apple-touch-icon.png" width="32" height="32" alt="" />Halls</a>
+        <div class="nav-links" id="navigation">
+          <a href="/#dining">Dining</a><a href="/#cata">Buses</a><a href="/#discover">Campus</a>
+        </div>
+        <a class="button button-small" href="/download.html">Get the app</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Menu"><span></span><span></span></button>
       </nav>
-      <main>
-        <section class="hero compact">
-          <div class="hero-copy">
-            <p class="eyebrow">Penn State · South</p>
-            <h1>South Food District</h1>
-            <p class="lede">
-              South Food District at Redifer Commons sits near College Avenue
-              with buffet and marketplace options. Halls organizes the
-              menu; Penn State remains the official source for hours and dining
-              details.
-            </p>
-            <div class="actions">
-              <a
-                class="button primary"
-                href="meetandeat://view-hall?provider=psu&amp;hall=south"
-                >Open in Halls</a
-              >
-              <a
-                class="button"
-                href="https://apps.apple.com/us/app/halls-campus-dining/id6446225508"
-                rel="noopener noreferrer"
-                >Download on the App Store</a
-              >
-            </div>
+      <div class="progress" aria-hidden="true"></div>
+    </header>
+    <main id="main" class="page">
+      <div class="wrap page-hero">
+        <div>
+          <img class="hall-art" src="/assets/halls/south.webp" width="256" height="256" alt="" />
+          <p class="eyebrow c-orange"><span class="chip">V</span>Penn State · South</p>
+          <h1 class="title">South Food District</h1>
+          <p class="lede">South Food District at Redifer Commons sits near College Avenue with buffet and marketplace options. Halls organizes the menu; Penn State remains the official source for hours and dining details.</p>
+          <div class="actions">
+            <a class="button" href="meetandeat://view-hall?provider=psu&amp;hall=south">Open in Halls</a>
+            <a class="button button-quiet" href="https://apps.apple.com/us/app/halls-campus-dining/id6446225508" rel="noopener noreferrer">Download on the App Store</a>
           </div>
-          <figure class="detail-showcase showcase-south">
-            <span class="showcase-kicker">South Food District</span>
-            <div class="showcase-device">
-              <img class="detail-image" src="/assets/details/south.webp"
-                width="540" height="1080" alt="South Food District menu in Halls" />
-            </div>
-            <figcaption><span>Sample menu · September 2026</span></figcaption>
-          </figure>
-        </section>
-        <section class="panel request-card">
-          <h2>Check the menu before you go.</h2>
-          <p>
-            Pick a meal and date in Halls to explore South’s menu.
-          </p>
-        </section>
-      </main>
-      <footer class="site-footer">
-        <p>© 2026 SwiftByte LLC</p>
-        <p>
-          <a href="mailto:support@swiftbyte.app">Support</a> ·
-          <a href="/privacypolicy.html">Privacy Policy</a>
-        </p>
-      </footer>
-    </div>
+          <div class="request-card hall-note"><p>Pick a meal and date in Halls to explore South’s menu.</p></div>
+          <a class="text-link back-link" href="/#dining">See everything Halls does</a>
+        </div>
+        <img class="phone" src="/assets/phones/home.webp" width="676" height="1392" alt="The PSU Dining screen in Halls listing all five halls and when each opens" />
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer-top">
+          <div>
+            <a class="brand" href="/" aria-label="Halls home"><img src="/assets/brand/apple-touch-icon.png" width="32" height="32" alt="" />Halls</a>
+            <p>Dining, buses and campus life at Penn State, in one free app.</p>
+          </div>
+          <div class="footer-links">
+            <div><span>Explore</span><a href="/#dining">Dining</a><a href="/#cata">CATA buses</a><a href="/#discover">Discover</a></div>
+            <div><span>Support</span><a href="/contactme.html">Contact &amp; support</a><a href="mailto:support@swiftbyte.app">support@swiftbyte.app</a><a href="https://www.instagram.com/hallsapp/">Instagram</a></div>
+            <div><span>Legal</span><a href="/privacypolicy.html">Privacy policy</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use</a></div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>Designed and built by Ryan Nair. © 2026 SwiftByte LLC.</span>
+          <span>An independent app, not affiliated with Penn State or CATA.</span>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
